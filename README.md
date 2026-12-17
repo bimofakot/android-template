@@ -9,8 +9,8 @@ Repositori template universal untuk proyek **Android & Kotlin** (aplikasi maupun
 - **Bahasa & UI:** 100% Kotlin 2.5.0 & Jetpack Compose Material 3 (BOM 2026.12.00)
 - **Build System:** Gradle Wrapper 9.9.4 + AGP 9.5.3 (Built-in Kotlin aktif, tanpa org.jetbrains.kotlin.android)
 - **Coroutines:** 1.11.0
-- **SDK & JDK:** minSdk 26, targetSdk/compileSdk 37, JDK 17
-- **Kualitas Kode:** dev.detekt (2.0.0-alpha.8) + ktlint_official (.editorconfig)
+- **SDK & JDK:** minSdk 26, targetSdk 37, compileSdk 37.1 (compileSdkMinor = 1), JDK 17
+- **Kualitas Kode:** dev.detekt (2.0.0-alpha.8, workaround sementara NoConsecutiveBlankLines) + ktlint_official (.editorconfig)
 - **Struktur Modular:** build-logic/ convention plugins (massbim.*) + gradle/libs.versions.toml
 
 ## Cara Menggunakan Template
@@ -57,3 +57,4 @@ Buat di Settings -> Rules -> Rulesets:
 - Tambahkan di Settings -> Secrets and variables -> Actions untuk repo aplikasi:
   - **Secrets:** KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS, KEY_PASSWORD.
   - **Variables (opsional):** STRICT_RELEASE_SIGNING (false saat setup, true saat produksi).
+
