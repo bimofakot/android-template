@@ -4,7 +4,7 @@ config:
 
 complexity:
   LongMethod:
-    threshold: 80
+    allowedLines: 80
   TooManyFunctions:
     allowedFunctionsPerFile: 20
     allowedFunctionsPerClass: 20
@@ -18,3 +18,4 @@ style:
 ktlint:
   active: true
   autoCorrect: false
+
