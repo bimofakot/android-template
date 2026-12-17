@@ -22,3 +22,5 @@ style:
 ktlint:
   active: true
   autoCorrect: false
+  NoConsecutiveBlankLines:
+    active: false # Workaround crash KtlintRule.emitFinding di dev.detekt 2.0.0-alpha.8
