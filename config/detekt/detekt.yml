@@ -9,6 +9,10 @@ complexity:
     allowedFunctionsPerFile: 20
     allowedFunctionsPerClass: 20
 
+naming:
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+
 style:
   MaxLineLength:
     maxLineLength: 120
@@ -18,4 +22,3 @@ style:
 ktlint:
   active: true
   autoCorrect: false
-
