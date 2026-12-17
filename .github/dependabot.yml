@@ -1,0 +1,56 @@
+version: 2
+
+updates:
+  - package-ecosystem: "gradle"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Jakarta"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "chore(deps)"
+      include: "scope"
+    labels:
+      - "dependencies"
+      - "gradle"
+    cooldown:
+      default-days: 7
+      semver-major-days: 14
+    groups:
+      detekt:
+        patterns:
+          - "dev.detekt*"
+      gradle-patch-minor:
+        update-types:
+          - "minor"
+          - "patch"
+        exclude-patterns:
+          - "dev.detekt*"
+      gradle-major:
+        update-types:
+          - "major"
+        exclude-patterns:
+          - "dev.detekt*"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Jakarta"
+    open-pull-requests-limit: 2
+    commit-message:
+      prefix: "ci(deps)"
+      include: "scope"
+    labels:
+      - "dependencies"
+      - "github-actions"
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions-updates:
+        patterns:
+          - "*"

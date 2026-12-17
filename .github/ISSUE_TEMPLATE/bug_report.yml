@@ -1,0 +1,33 @@
+name: Bug Report
+description: Laporkan bug atau error yang terjadi
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Deskripsi Bug
+      description: Jelaskan secara singkat apa yang terjadi.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Langkah Reproduksi
+      placeholder: |
+        1. Buka layar ...
+        2. Tekan tombol ...
+        3. Muncul error ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versi Aplikasi / Android
+      placeholder: Contoh: v0.1.0, Android 15
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log / Screenshot (Opsional)
+      render: shell
