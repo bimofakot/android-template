@@ -6,8 +6,8 @@ complexity:
   LongMethod:
     threshold: 80
   TooManyFunctions:
-    thresholdInFiles: 20
-    thresholdInClasses: 20
+    allowedFunctionsPerFile: 20
+    allowedFunctionsPerClass: 20
 
 style:
   MaxLineLength:

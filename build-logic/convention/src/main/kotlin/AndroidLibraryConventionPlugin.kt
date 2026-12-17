@@ -14,6 +14,7 @@ class AndroidLibraryConventionPlugin : Plugin<Project> {
 
         extensions.configure<LibraryExtension> {
             compileSdk = compileSdkValue
+            compileSdkMinor = 1
 
             defaultConfig {
                 minSdk = minSdkValue
@@ -28,3 +29,4 @@ class AndroidLibraryConventionPlugin : Plugin<Project> {
         }
     }
 }
+

@@ -17,6 +17,7 @@ class AndroidApplicationConventionPlugin : Plugin<Project> {
 
         extensions.configure<ApplicationExtension> {
             compileSdk = compileSdkValue
+            compileSdkMinor = 1
 
             defaultConfig {
                 minSdk = minSdkValue
@@ -55,3 +56,4 @@ class AndroidApplicationConventionPlugin : Plugin<Project> {
         return major * 10000 + minor * 100 + patch
     }
 }
+
